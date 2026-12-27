@@ -1,0 +1,14 @@
+series_scope,date_utc,subnet_id,subnet_largest_coldkey_share_pct,network_median_largest_coldkey_share_pct,subnet_minus_network_pp,network_subnets_measured,active_subnet_coldkey_groups,subnet_source,network_source
+subnet_archive,2025-12-15,89,45.26,46.72,-1.46,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-01-15,89,53.85,42.98,10.87,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-02-15,89,43.86,41.61,2.25,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-03-15,89,51.47,43.79,7.68,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-04-15,89,51.12,42.53,8.59,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-05-15,89,50.47,47.32,3.15,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-06-15,89,50.85,56.23,-5.38,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-07-15,89,69.90,55.09,14.81,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-08-15,89,77.88,61.23,16.65,127,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-09-15,89,79.85,60.48,19.37,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-10-15,89,76.74,60.22,16.52,127,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-11-15,89,71.68,61.24,10.44,128,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+subnet_archive,2026-12-15,89,71.68,63.82,7.86,137,,docs/live/history_lab.html,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
