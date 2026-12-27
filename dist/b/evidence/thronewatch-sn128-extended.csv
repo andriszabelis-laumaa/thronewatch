@@ -1,0 +1,16 @@
+series_scope,date_utc,subnet_id,subnet_largest_coldkey_share_pct,network_median_largest_coldkey_share_pct,subnet_minus_network_pp,network_subnets_measured,active_subnet_coldkey_groups,subnet_source,network_source
+extended_sample,2025-07-15,128,85.66,,,,2,examples/validators_six_subnets.csv,
+extended_sample,2025-08-15,128,37.93,,,,6,examples/validators_six_subnets.csv,
+extended_sample,2025-09-15,128,41.17,,,,9,examples/validators_six_subnets.csv,
+extended_sample,2025-10-15,128,52.14,,,,10,examples/validators_six_subnets.csv,
+extended_sample,2025-11-15,128,38.75,,,,11,examples/validators_six_subnets.csv,
+extended_sample,2025-12-15,128,31.43,46.72,-15.29,128,11,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-01-15,128,40.67,42.98,-2.31,128,12,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-02-15,128,48.58,41.61,6.97,128,11,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-03-15,128,49.29,43.79,5.50,128,11,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-04-15,128,50.81,42.53,8.28,128,13,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-05-15,128,55.19,47.32,7.87,128,13,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-06-15,128,61.44,56.23,5.21,128,11,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-07-15,128,55.51,55.09,0.42,128,11,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-08-15,128,58.66,61.23,-2.57,127,12,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
+extended_sample,2026-09-15,128,60.64,60.48,0.16,128,9,examples/validators_six_subnets.csv,docs/live/history_lab.html; coverage cross-check: history_monthly.csv
