@@ -1,0 +1,212 @@
+[
+  {
+    "netuid": 2,
+    "registration_block": 2734060,
+    "first_high": "2026-10-15",
+    "last_high": "2026-10-15",
+    "fixed_detected": false,
+    "adaptive_detected": true,
+    "left_flank": "2026-09-15",
+    "right_flank": "2026-11-15"
+  },
+  {
+    "netuid": 11,
+    "registration_block": 2918568,
+    "first_high": "2026-08-15",
+    "last_high": "2026-09-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-10-15"
+  },
+  {
+    "netuid": 11,
+    "registration_block": 2918568,
+    "first_high": "2026-11-15",
+    "last_high": "2026-11-15",
+    "fixed_detected": false,
+    "adaptive_detected": false,
+    "left_flank": "2026-10-15",
+    "right_flank": "2026-12-15"
+  },
+  {
+    "netuid": 18,
+    "registration_block": 1604679,
+    "first_high": "2026-08-15",
+    "last_high": "2026-08-15",
+    "fixed_detected": false,
+    "adaptive_detected": false,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-09-15"
+  },
+  {
+    "netuid": 22,
+    "registration_block": 2009702,
+    "first_high": "2026-07-15",
+    "last_high": "2026-07-15",
+    "fixed_detected": false,
+    "adaptive_detected": true,
+    "left_flank": "2026-06-15",
+    "right_flank": "2026-08-15"
+  },
+  {
+    "netuid": 32,
+    "registration_block": 2515294,
+    "first_high": "2026-07-15",
+    "last_high": "2026-10-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-06-15",
+    "right_flank": "2026-11-15"
+  },
+  {
+    "netuid": 41,
+    "registration_block": 3394182,
+    "first_high": "2026-08-15",
+    "last_high": "2026-10-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-11-15"
+  },
+  {
+    "netuid": 49,
+    "registration_block": 6783158,
+    "first_high": "2026-08-15",
+    "last_high": "2026-09-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-10-15"
+  },
+  {
+    "netuid": 55,
+    "registration_block": 4703386,
+    "first_high": "2026-10-15",
+    "last_high": "2026-10-15",
+    "fixed_detected": false,
+    "adaptive_detected": false,
+    "left_flank": "2026-09-15",
+    "right_flank": "2026-11-15"
+  },
+  {
+    "netuid": 66,
+    "registration_block": 4958013,
+    "first_high": "2026-08-15",
+    "last_high": "2026-08-15",
+    "fixed_detected": false,
+    "adaptive_detected": false,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-09-15"
+  },
+  {
+    "netuid": 68,
+    "registration_block": 4972413,
+    "first_high": "2026-08-15",
+    "last_high": "2026-09-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-10-15"
+  },
+  {
+    "netuid": 77,
+    "registration_block": 5128460,
+    "first_high": "2026-09-15",
+    "last_high": "2026-09-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-08-15",
+    "right_flank": "2026-10-15"
+  },
+  {
+    "netuid": 81,
+    "registration_block": 5203057,
+    "first_high": "2026-07-15",
+    "last_high": "2026-09-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-06-15",
+    "right_flank": "2026-10-15"
+  },
+  {
+    "netuid": 88,
+    "registration_block": 5299805,
+    "first_high": "2026-09-15",
+    "last_high": "2026-09-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-08-15",
+    "right_flank": "2026-10-15"
+  },
+  {
+    "netuid": 89,
+    "registration_block": 5313364,
+    "first_high": "2026-08-15",
+    "last_high": "2026-10-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-11-15"
+  },
+  {
+    "netuid": 104,
+    "registration_block": 5528520,
+    "first_high": "2026-07-15",
+    "last_high": "2026-08-15",
+    "fixed_detected": false,
+    "adaptive_detected": true,
+    "left_flank": "2026-06-15",
+    "right_flank": "2026-09-15"
+  },
+  {
+    "netuid": 107,
+    "registration_block": 7457580,
+    "first_high": "2026-09-15",
+    "last_high": "2026-11-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-08-15",
+    "right_flank": "2026-12-15"
+  },
+  {
+    "netuid": 112,
+    "registration_block": 5633022,
+    "first_high": "2026-08-15",
+    "last_high": "2026-08-15",
+    "fixed_detected": false,
+    "adaptive_detected": false,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-09-15"
+  },
+  {
+    "netuid": 117,
+    "registration_block": 5710859,
+    "first_high": "2026-09-15",
+    "last_high": "2026-09-15",
+    "fixed_detected": true,
+    "adaptive_detected": true,
+    "left_flank": "2026-08-15",
+    "right_flank": "2026-10-15"
+  },
+  {
+    "netuid": 118,
+    "registration_block": 5724794,
+    "first_high": "2026-08-15",
+    "last_high": "2026-08-15",
+    "fixed_detected": false,
+    "adaptive_detected": false,
+    "left_flank": "2026-07-15",
+    "right_flank": "2026-09-15"
+  },
+  {
+    "netuid": 123,
+    "registration_block": 5794330,
+    "first_high": "2026-07-15",
+    "last_high": "2026-07-15",
+    "fixed_detected": false,
+    "adaptive_detected": true,
+    "left_flank": "2026-06-15",
+    "right_flank": "2026-08-15"
+  }
+]

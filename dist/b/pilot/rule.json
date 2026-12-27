@@ -1,0 +1,18 @@
+{
+  "design": "Retrospective pilot v1. Prior aggregate results and SN78 were known. No independent blind holdout.",
+  "archive_dates": ["2025-12-15","2026-12-15"],
+  "history_through": "2026-06-15",
+  "test": ["2026-07-15","2026-12-15"],
+  "threshold_pct": 75,
+  "trigger_min_pct": 60,
+  "trigger_max_exclusive_pct": 75,
+  "fixed_months": [9,12],
+  "trigger_months": [6,9],
+  "extra_months": [7,10],
+  "follow_up": "After a common checkpoint in [60%,75%), add one next-month observation. Do not recurse.",
+  "cost": "One subnet-date measured in test = one check. June is already available to both. No cost for measuring the reference is counted.",
+  "cohort": "125 complete 13-reading profiles for comparison with the existing demo. Exact results also for SN78.",
+  "episode": "Maximal series >=75% starting in test, immediately flanked by a lower monthly observation on each side. June may serve as the left flank. Exclude left- and right-censored runs.",
+  "delay": "First detected high month minus first reference high month, in monthly steps. Leave undetected episodes blank.",
+  "control": "Same number of extra checks on each follow-up date, assigned uniformly among the 125 IDs without replacement, independently between dates. Analytic expected missed count, no synthetic data."
+}

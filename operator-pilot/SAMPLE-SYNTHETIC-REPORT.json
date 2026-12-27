@@ -1,0 +1,24 @@
+{
+  "dataset": "synthetic",
+  "cohort_start_utc": "2026-11-10T00:00:00+00:00",
+  "cohort_end_exclusive_utc": "2026-12-10T00:00:00+00:00",
+  "observed_as_of_utc": "2026-12-17T00:00:00+00:00",
+  "entered": 8,
+  "known_day_7_outcomes": 6,
+  "exited_by_day_7": 4,
+  "retained_at_day_7": 2,
+  "day_7_unknown": 2,
+  "exit_share_of_known": 0.666667,
+  "exit_share_all_lower_upper": [
+    0.5,
+    0.75
+  ],
+  "exits_by_protection_timing": {
+    "before_protection_end": 1,
+    "within_24h_after_protection_end": 1,
+    "later": 1,
+    "protection_unknown": 1
+  },
+  "excluded_outside_cohort": 1,
+  "caveat": "Registration episodes, not unique people. Coverage is operator-supplied and not independently authenticated by this tool. Not a causal estimate."
+}

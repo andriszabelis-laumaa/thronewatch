@@ -1,0 +1,91 @@
+{
+  "panel": {
+    "ids": 125,
+    "episodes": 34,
+    "reference_checks": 750,
+    "uniform_expected_missed": 14.72,
+    "fixed": {
+      "checks": 250,
+      "detected": 17,
+      "missed": 17,
+      "delay_histogram": {
+        "1": 5,
+        "2": 3,
+        "0": 9
+      },
+      "mean_lag": 0.647,
+      "median_lag": 0
+    },
+    "adaptive": {
+      "checks": 313,
+      "detected": 23,
+      "missed": 11,
+      "delay_histogram": {
+        "0": 18,
+        "1": 5
+      },
+      "mean_lag": 0.217,
+      "median_lag": 0
+    },
+    "earlier_on_shared": 3
+  },
+  "sn78": {
+    "ids": 1,
+    "episodes": 2,
+    "reference_checks": 6,
+    "uniform_expected_missed": 1.496,
+    "fixed": {
+      "checks": 2,
+      "detected": 0,
+      "missed": 2,
+      "delay_histogram": {},
+      "mean_lag": null,
+      "median_lag": null
+    },
+    "adaptive": {
+      "checks": 3,
+      "detected": 1,
+      "missed": 1,
+      "delay_histogram": {
+        "0": 1
+      },
+      "mean_lag": 0,
+      "median_lag": 0
+    },
+    "earlier_on_shared": 0
+  },
+  "extras": {
+    "7": 32,
+    "10": 31
+  },
+  "observations": [
+    "69.878496150400",
+    "85.943907511558",
+    "61.054940140492",
+    "47.134824148878",
+    "84.536850012713",
+    "90.486054561280",
+    "46.489289711400"
+  ],
+  "visits": {
+    "fixed": [
+      9,
+      12
+    ],
+    "adaptive": [
+      7,
+      9,
+      12
+    ]
+  },
+  "sn78_events": [
+    [
+      "2026-07-15",
+      "2026-07-15"
+    ],
+    [
+      "2026-10-15",
+      "2026-11-15"
+    ]
+  ]
+}

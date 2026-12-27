@@ -1,0 +1,70 @@
+{
+  "source": "wss://lite.chain.opentensor.ai:443",
+  "sdk": "11.3.15",
+  "metric": "active-permit-positive-total_stake.rao-by-coldkey-v1",
+  "block": 9769579,
+  "block_hash": "0xb7a77324fd0c6e8fdfadc0a9190ac1696f05dd13b704f306144282926543133d",
+  "block_utc": "2026-12-21T07:50:00+00:00",
+  "fetched_utc": "2026-12-21T07:50:47.605183+00:00",
+  "rpc_calls": 24,
+  "basis": "Single finalized block aggregate: excludes non-active, no permit, nonpositive stake; sums weights by coldkey, stores no identities; not archive data.",
+  "omitted_ids_due_to_limit": [],
+  "observations": [
+    {
+      "status": "observed",
+      "id": 139,
+      "eligible": 3,
+      "groups": 3,
+      "largest_rao": "764039572933072",
+      "total_rao": "1053299991701640",
+      "share_pct": "72.537699"
+    },
+    {
+      "status": "observed",
+      "id": 140,
+      "eligible": 2,
+      "groups": 2,
+      "largest_rao": "207680801342472",
+      "total_rao": "244091530720489",
+      "share_pct": "85.083166"
+    },
+    {
+      "status": "observed",
+      "id": 141,
+      "eligible": 2,
+      "groups": 2,
+      "largest_rao": "1054035904023535",
+      "total_rao": "1057842739623514",
+      "share_pct": "99.640132"
+    }
+  ],
+  "rows": [
+    {
+      "status": "observed",
+      "id": 139,
+      "eligible": 3,
+      "groups": 3,
+      "largest_rao": "764039572933072",
+      "total_rao": "1053299991701640",
+      "share_pct": "72.537699"
+    },
+    {
+      "status": "observed",
+      "id": 140,
+      "eligible": 2,
+      "groups": 2,
+      "largest_rao": "207680801342472",
+      "total_rao": "244091530720489",
+      "share_pct": "85.083166"
+    },
+    {
+      "status": "observed",
+      "id": 141,
+      "eligible": 2,
+      "groups": 2,
+      "largest_rao": "1054035904023535",
+      "total_rao": "1057842739623514",
+      "share_pct": "99.640132"
+    }
+  ]
+}

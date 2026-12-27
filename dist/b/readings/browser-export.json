@@ -1,0 +1,45 @@
+{
+  "mode": "on-demand",
+  "reading": {
+    "source": "wss://lite.chain.opentensor.ai:443",
+    "sdk": "11.3.15",
+    "metric": "active-permit-positive-total_stake.rao-by-coldkey-v1",
+    "block": 9769147,
+    "block_hash": "0xcdeab79b0dab139074792044d726829b3825cc3a8405fd79a9ce0325c7f50011",
+    "utc": "2026-12-21T06:23:36+00:00",
+    "read_utc": "2026-12-21T06:24:16.199841+00:00",
+    "rpc": 13,
+    "rows": [
+      {
+        "id": 78,
+        "eligible": 3,
+        "groups": 3,
+        "largest_rao": "540154217935852",
+        "total_rao": "1119539849581397",
+        "share_pct": "48.247878"
+      },
+      {
+        "id": 53,
+        "eligible": 13,
+        "groups": 13,
+        "largest_rao": "3104486978577569",
+        "total_rao": "5250404499479620",
+        "share_pct": "59.128530"
+      },
+      {
+        "id": 86,
+        "eligible": 3,
+        "groups": 3,
+        "largest_rao": "923759777160524",
+        "total_rao": "1465570771683826",
+        "share_pct": "63.030718"
+      }
+    ]
+  },
+  "checkpoint_utc": "2026-12-15",
+  "checkpoint_pct": {
+    "53": "42.160757239569",
+    "78": "46.489289711400",
+    "86": "63.889073270850"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "lite": {
+    "source": "wss://lite.chain.opentensor.ai:443",
+    "sdk": "11.3.15",
+    "metric": "active-permit-positive-total_stake.rao-by-coldkey-v1",
+    "block": 9769098,
+    "block_hash": "0x20f8f2dc614b3bb382ae777ee2bdc6ea289deb01d6a428e38fc7eb1a428367d3",
+    "utc": "2026-12-21T06:13:48+00:00",
+    "read_utc": "2026-12-21T06:14:35.554786+00:00",
+    "rpc": 24,
+    "rows": [
+      {
+        "id": 78,
+        "eligible": 3,
+        "groups": 3,
+        "largest_rao": "540003301263708",
+        "total_rao": "1119352801977461",
+        "share_pct": "48.242458"
+      },
+      {
+        "id": 53,
+        "eligible": 13,
+        "groups": 13,
+        "largest_rao": "3104486858874424",
+        "total_rao": "5251221596556088",
+        "share_pct": "59.119327"
+      },
+      {
+        "id": 86,
+        "eligible": 3,
+        "groups": 3,
+        "largest_rao": "923611643932042",
+        "total_rao": "1465392316545766",
+        "share_pct": "63.028285"
+      }
+    ]
+  },
+  "archive": {
+    "source": "wss://archive.chain.opentensor.ai:443",
+    "sdk": "11.3.15",
+    "metric": "active-permit-positive-total_stake.rao-by-coldkey-v1",
+    "block": 9769098,
+    "block_hash": "0x20f8f2dc614b3bb382ae777ee2bdc6ea289deb01d6a428e38fc7eb1a428367d3",
+    "utc": "2026-12-21T06:13:48+00:00",
+    "read_utc": "2026-12-21T06:15:11.693862+00:00",
+    "rpc": 19,
+    "rows": [
+      {
+        "id": 78,
+        "eligible": 3,
+        "groups": 3,
+        "largest_rao": "540003301263708",
+        "total_rao": "1119352801977461",
+        "share_pct": "48.242458"
+      },
+      {
+        "id": 53,
+        "eligible": 13,
+        "groups": 13,
+        "largest_rao": "3104486858874424",
+        "total_rao": "5251221596556088",
+        "share_pct": "59.119327"
+      },
+      {
+        "id": 86,
+        "eligible": 3,
+        "groups": 3,
+        "largest_rao": "923611643932042",
+        "total_rao": "1465392316545766",
+        "share_pct": "63.028285"
+      }
+    ]
+  },
+  "july": {
+    "source": "wss://archive.chain.opentensor.ai:443",
+    "sdk": "11.3.15",
+    "metric": "active-permit-positive-total_stake.rao-by-coldkey-v1",
+    "block": 8623139,
+    "block_hash": "0x79dd828ef23314e55919c6105ef8354e727cfcaa9040477f3654465cb3d3c732",
+    "utc": "2026-07-15T00:00:00+00:00",
+    "read_utc": "2026-12-21T06:16:30.131116+00:00",
+    "rpc": 12,
+    "rows": [
+      {
+        "id": 78,
+        "eligible": 4,
+        "groups": 4,
+        "largest_rao": "1131828738738060",
+        "total_rao": "1316938886663779",
+        "share_pct": "85.943908"
+      },
+      {
+        "id": 53,
+        "eligible": 12,
+        "groups": 12,
+        "largest_rao": "1215110761749520",
+        "total_rao": "4261904502256439",
+        "share_pct": "28.510981"
+      },
+      {
+        "id": 86,
+        "eligible": 12,
+        "groups": 12,
+        "largest_rao": "608493381478093",
+        "total_rao": "1701097591167577",
+        "share_pct": "35.770633"
+      }
+    ]
+  },
+  "july_csv_pct": {
+    "53": "28.510980504284",
+    "78": "85.943907511558",
+    "86": "35.770633303904"
+  },
+  "loopback": {
+    "source": "wss://lite.chain.opentensor.ai:443",
+    "sdk": "11.3.15",
+    "metric": "active-permit-positive-total_stake.rao-by-coldkey-v1",
+    "block": 9769135,
+    "block_hash": "0x46a6df6e522d1652b2c1054d56cd4144be6372c323afc51704819ae1f6aed922",
+    "utc": "2026-12-21T06:21:12+00:00",
+    "read_utc": "2026-12-21T06:21:57.081862+00:00",
+    "rpc": 13,
+    "rows": [
+      {
+        "id": 78,
+        "eligible": 3,
+        "groups": 3,
+        "largest_rao": "540152805434116",
+        "total_rao": "1119537922875900",
+        "share_pct": "48.247835"
+      },
+      {
+        "id": 53,
+        "eligible": 13,
+        "groups": 13,
+        "largest_rao": "3104486978577569",
+        "total_rao": "5250404469623325",
+        "share_pct": "59.128530"
+      },
+      {
+        "id": 86,
+        "eligible": 3,
+        "groups": 3,
+        "largest_rao": "923758620657743",
+        "total_rao": "1465569353597900",
+        "share_pct": "63.030700"
+      }
+    ]
+  }
+}

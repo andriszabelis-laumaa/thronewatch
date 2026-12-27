@@ -1,0 +1,44 @@
+1
+00:00:00,120 --> 00:00:06,180
+Thronewatch turns my master's research into a practical monitoring decision for
+Bittensor.
+
+2
+00:00:06,400 --> 00:00:13,740
+On subnet fifty-three, the largest validator group's share barely moved. The
+second-largest nearly doubled.
+
+3
+00:00:13,960 --> 00:00:21,020
+We ask when an extra check is worth doing. On subnet twenty-two, June triggered an
+extra visit in July.
+
+4
+00:00:21,240 --> 00:00:27,980
+Quarterly checks missed that July episode. The targeted plan found it, with four
+checks instead of two.
+
+5
+00:00:28,200 --> 00:00:38,220
+We separated changing subnet generations. Across one hundred twenty-five
+historical slots, quarterly checks found twelve of twenty-four closed episodes.
+
+6
+00:00:38,440 --> 00:00:46,100
+With sixty-three extra checks, the targeted plan found eighteen. This is a
+retrospective test, not a forecast.
+
+7
+00:00:46,320 --> 00:00:52,740
+For deeper exploration, rotate the optional cube and inspect measures like HHI and
+Gini.
+
+8
+00:00:52,960 --> 00:00:59,940
+The next proposed check is January fifteenth for subnet eighty-six, if the same
+registration still exists.
+
+9
+00:01:00,160 --> 00:01:08,980
+Operator Weekly is our proposed paid pilot. Should a subnet recruit more qualified
+miners, or improve the time to first evaluation?
